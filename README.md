@@ -29,31 +29,32 @@ O sistema será desenvolvido para facilitar a vida dos estudantes, permitindo o 
 ## Requisitos funcionais e dados do sistema
 
 ### Cliente
-- ID do cliente;
-- Nome;
-- E-mail;
-- CPF;
-- RGM;
-- Senha.
+ID do cliente;
+Nome;
+E-mail;
+CPF;
+RGM;
+Senha;
 
 ### Item do pedido
-- ID do item;
-- Tipo;
-- Quantidade;
-- Valor.
+ID_item;
+ID_ped;
+Tipo;
+Quantidade;
+Valor_total;
 
 ### Pedido
-- ID do pedido;
-- CPF;
-- Quantidade;
-- Data;
-- Valor total.
+ID_ped;
+CPF;
+Quantidade;
+Data;
+Valor_Total;
 
 ### Pagamento
-- ID do pagamento;
-- ID do pedido;
-- Data do pagamento;
-- Valor total.
+ID_pg;
+ID_ped;
+Data_pagamento;
+- Valor total;
 
 ## Automação do pagamento
 
