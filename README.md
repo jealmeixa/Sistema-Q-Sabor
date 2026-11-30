@@ -67,7 +67,7 @@ Dessa forma, o sistema facilitará o controle dos pedidos e pagamentos, tornando
 
 ## Documentação completa
 
-[Visualizar documentação do Q'Sabor (PDF)](docs/Documenta%C3%A7%C3%A3o%20Q'Sabor%20.pdf)
+[Visualizar documentação do Q'Sabor (PDF)](docs/Documentação%20Q'Sabor%20.pdf)
 
 
 
