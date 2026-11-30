@@ -1,0 +1,16 @@
+{
+    "elements": {
+        "div": {
+            "attributes": {
+                "class": {}
+            }
+        },
+        "form": {
+            "attributes": {
+                "method": {}
+            }
+        },
+        "h1": {}
+    },
+    "attributes": {}
+}

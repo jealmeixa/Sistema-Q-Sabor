@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q.Sabor - Cadastro</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="centralizado">
+
+        <div class="container-form">
+            <img src="imagem/logoc.png" alt="" class="logo-flutuante"/>
+
+            <h2>Cadastro Cliente</h2>
+            <br>
+
+            <form  action="ManterCliente" method="post">
+                <label>Nome:</label> 
+                <input type="text" name="nome" placeholder="Nome Completo..." required>
+
+                <label>E-mail:</label>
+                <input type="email" name="email" placeholder="Digite seu e-mail..." readonly onfocus="this.removeAttribute('readonly');" required>
+
+                <div class="row"> <div class="col">
+                        <label>CPF:</label>
+                        <input type="text" name="cpf" placeholder="000.000.000-00" required>
+                    </div>
+                    <div class="col">
+                        <label>RGM:</label>
+                        <input type="text" name="rgm" placeholder="00000000" required>
+                    </div>
+                </div>
+
+                <label>Senha:</label>
+                <input type="password" name="senha" placeholder="Digite sua senha..." autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly');" required>
+
+                <div class="btn-container">
+                    <a href="acesso2.html" class="btn btn-voltar">Voltar</a>
+                    <button type="submit" class="btn" value="Cadastrar">Cadastrar</button>
+                </div> 
+            </form>
+        </div>
+
+    </body>
+</html>
